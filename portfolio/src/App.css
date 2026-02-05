@@ -1,0 +1,9 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}

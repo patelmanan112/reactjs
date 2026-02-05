@@ -1,0 +1,32 @@
+.mainProduct{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+    margin: auto;
+    margin-top: 10vh;
+}
+.imageProduct{
+    width: 30%;
+}
+.containerProduct{
+    box-sizing: border-box;
+  
+    padding: 20px;
+      padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    object-fit: fill;
+    width: 30%;
+    height: 350px;
+    border-radius: 27px;
+}
+.manage{
+    display: flex;
+   justify-content: space-between;
+   width: 100%;
+}

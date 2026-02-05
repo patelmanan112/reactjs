@@ -1,0 +1,10 @@
+.contain{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+.mainFood{
+    width: 45%;
+}

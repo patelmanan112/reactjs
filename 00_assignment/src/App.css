@@ -1,0 +1,35 @@
+**{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+  
+}
+.navBar{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(195, 228, 195);
+}
+.navBar link{
+  text-decoration: none;
+  cursor: pointer;
+}
+.allBox{
+    display: grid;
+    grid-template-columns: 400px 400px;
+    margin: auto;
+    justify-content: center;
+    grid-template-rows: 370px 370px;
+    gap: 20px;
+    margin-top: 15vh;
+}
+.box{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+  
+}
+.foodImage1{
+    width: 100%;
+}

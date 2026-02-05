@@ -1,0 +1,20 @@
+.AssignmentList{
+    border: 2px solid black;
+    padding: 10px;
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    /* width: 300px; */
+}
+.containallAssignment{
+display: grid;
+grid-template-columns: 300px 300px;
+gap: 20px;
+/* margin: auto; */
+justify-content: center;
+align-items: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

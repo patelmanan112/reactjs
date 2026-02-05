@@ -1,0 +1,14 @@
+.imageAll{
+    width: 85%;
+}
+.main{
+    width: 45%;
+}
+.contain{
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+}

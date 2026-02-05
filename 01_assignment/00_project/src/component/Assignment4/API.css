@@ -1,0 +1,14 @@
+.allAPICard{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin: auto;
+    width: 90%;
+    /* justify-content: center; */
+    align-items: center;
+}
+.allAPI{
+    border: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+}

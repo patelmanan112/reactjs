@@ -1,0 +1,19 @@
+.allBox{
+    display: grid;
+    grid-template-columns: 400px 400px;
+    margin: auto;
+    justify-content: center;
+    grid-template-rows: 370px 370px;
+    gap: 20px;
+}
+.box{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+  
+}
+.foodImage1{
+    width: 100%;
+}
